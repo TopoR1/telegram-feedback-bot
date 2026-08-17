@@ -1,0 +1,20 @@
+{
+  "name": "dodo-feedback-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Telegram bot for private employee feedback",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0 <23"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.0.3",
+    "dotenv": "^17.4.2",
+    "grammy": "^1.45.1"
+  }
+}
